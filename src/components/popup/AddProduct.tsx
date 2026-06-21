@@ -73,7 +73,7 @@ const AddProduct: React.FC<PopupProps> = ({ isOpen, onClose, editProduct }) => {
 
       if (editProduct.image) {
         // setPreview(`http://localhost:3000/upload/${editProduct.image}`);
-        setPreview(`https://intex-market-production.up.railway.app/api/upload/${editProduct.image}`);
+        setPreview(`https://intex-market-production.up.railway.app/upload/${editProduct.image}`);
       }
     } else {
       resetForm();
