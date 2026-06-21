@@ -90,7 +90,8 @@ const OrderWrapper = () => {
             key={order.id}
             name={order.clientName}
             phone={order.clientPhone}
-            image={`http://localhost:3000/upload/${order.productImg}`}
+            // image={`http://localhost:3000/upload/${order.productImg}`}
+            image={`https://intex-market-production.up.railway.app/api/upload/${order.productImg}`}
             size={order.size}
             price={formatPrice(order.price)}
             address={order.clientAddress}

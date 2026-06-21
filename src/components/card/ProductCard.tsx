@@ -37,7 +37,8 @@ const ProductCard: React.FC<ProductCardProps> = ({
     >
       <div style={{ width: 160 }}>
         <img
-          src={`http://localhost:3000/upload/${image}`}
+          // src={`http://localhost:3000/upload/${image}`}
+          src={`https://intex-market-production.up.railway.app/api/upload/${image}`}
           alt="product"
           style={{
             height: '50px',
